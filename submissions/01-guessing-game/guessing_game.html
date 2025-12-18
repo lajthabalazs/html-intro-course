@@ -34,25 +34,82 @@
     /* This is the style of the body element */
     body {
         font-family: Georgia, serif;
-        background: black url(smoke.png);
-        background-size: 100% 100%;
+        background: black url(smoke.png) no-repeat center center fixed; ;
+        background-size: cover;
         margin: 0;
         padding: 0;
     }
 
     /* Set up the style of the boxes of the two screens */
+    .box {
+        height: 90vh;
+        width: 90vw;
+        margin: 5vh 5vw 5vh 5vw;
+        border: 5px solid black;
+        box-sizing: border-box;
+    }
+    #title {
+        background-color: rgba(0, 0, 0, 0.7);
+        font-family: "Times New Roman", serif;
+        text-transform: uppercase;
+        padding-top: 25vh;
+        color: #C7CDD1;
+    }
 
-    /* Set up the style for the title screen */
+    #title1 {
+        font-size: 8vh;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+    }
+    #title2 {
+        font-size: 15vh;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+    }
+    #subtitle {
+        font-size: 3vh;
+        margin: 0 0 0 50vw;
+    }
+    #subtitle span {
+        font-size: 5vh;
+    }
 
     /* Set up the style for the p and big */
 
     /* Set up the style for the title and subtitle */
 
     /* Set up the style for the main screen */
+    #main {
+        font-family: "Times New Roman", serif;
+        padding-top: 25vh;
+        color: #000000;
+        text-align: center;
+        display: none;
+    }
 
-    /* Set up the style for 'button' */
+    #main p {
+        font-size: 5vh;
+    }
 
-    /* Set up the style for hint */
+    #hint {
+        color: red;
+    }
+    #guess {
+        font-size: 10vh;
+    }
+
+    #button {
+        font-size: 3vh;
+        color: black;
+        text-decoration: none;
+        background-color: darkgray;
+        border: 0.5vh solid black;
+        padding: 1vh 4vh 1vh 4vh;
+        border-radius: 2vh;
+    }
+
     </style>
 </head>
 <body>
@@ -60,8 +117,8 @@
     <div class="box" id="title">
         <p id="title1">Fantastic</p>
         <p id="title2">Number</p>
-        <p id="subtitle">that <big>You Need</big><br>
-            to <big>Guess</big></p>
+        <p id="subtitle">that <span>You Need</span><br>
+            to <span>Guess</span></p>
     </div>
 
     <!-- the game screen -->
