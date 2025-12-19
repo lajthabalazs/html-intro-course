@@ -52,7 +52,8 @@
         }
         //   Case 6: the guess is correct
         if (guess === answer) {
-            hint.innerText = "That's right!"
+            guessTextbox.innerText = "-";
+            hint.innerText = "That's right, it was " + answer + "!"
             start();
         }
     }
@@ -61,7 +62,7 @@
     /* This is the style of the body element */
     body {
         font-family: Georgia, serif;
-        background: black url(smoke.png) no-repeat center center fixed; ;
+        background: white url(smoke.png) no-repeat center center fixed; ;
         background-size: cover;
         margin: 0;
         padding: 0;
